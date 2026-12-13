@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dd673349-57ad-4db2-aa56-50bcc319dcb5" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3NNB1Tdtw26PKEt3fx9kBbY1KlZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App.question 1.dart.executor": "Run",
+    "Dart Command Line App.question 2.dart.executor": "Run",
+    "Dart Command Line App.question 4.dart.executor": "Run",
+    "Dart Command Line App.question 5.dart.executor": "Run",
+    "Dart Command Line App.question 6.dart.executor": "Run",
+    "Dart Command Line App.question3.dart.executor": "Run",
+    "Dart Command Line App.question_10.dart.executor": "Run",
+    "Dart Command Line App.question_6.dart.executor": "Run",
+    "Dart Command Line App.question_7.dart.executor": "Run",
+    "Dart Command Line App.question_8.dart.executor": "Run",
+    "Dart Command Line App.question_9.dart.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dd673349-57ad-4db2-aa56-50bcc319dcb5" name="Changes" comment="" />
+      <created>1797077431526</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797077431526</updated>
+    </task>
+    <servers />
+  </component>
+</project>
